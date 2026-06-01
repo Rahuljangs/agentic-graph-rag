@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv/
+venv/
+.DS_Store
+
+# Large data files (rebuild with scripts)
+data/
+
+# Large result files (predictions, checkpoints)
+results/**/*.json
+results/**/predictions_*.json
+results/**/scores_*_checkpoint.json
+results/**/hotpotqa_100_checkpoint.json
+results/**/hotpotqa_100_trad_predictions.json
+
+# Keep summary results and reports
+!results/
+!results/README.md
+!results/medical/
+!results/medical/evaluation_report.txt
+!results/hotpotqa/
+!results/hotpotqa/evaluation_summary.json
