@@ -1,9 +1,35 @@
 {
-  "n_questions": 100,
-  "traditional_avg": 70.90225487923449,
-  "graph_avg": 79.42866891493829,
-  "delta": 8.526414035703795,
-  "graph_wins": 20,
-  "trad_wins": 4,
-  "ties": 76
+  "dataset": "HotpotQA (distractor, validation split)",
+  "question_type": "bridge (multi-hop)",
+  "total_questions": 500,
+  "batches": [
+    {
+      "name": "Q1-100",
+      "n_questions": 100,
+      "traditional_avg": 70.9,
+      "graph_avg": 79.4,
+      "delta": 8.5,
+      "graph_wins": 20,
+      "trad_wins": 4,
+      "ties": 76
+    },
+    {
+      "name": "Q101-500",
+      "n_questions": 400,
+      "traditional_avg": 70.0,
+      "graph_avg": 80.9,
+      "delta": 10.9,
+      "graph_wins": 83,
+      "trad_wins": 23,
+      "ties": 294
+    }
+  ],
+  "overall": {
+    "traditional_avg": 70.2,
+    "graph_avg": 80.6,
+    "delta": 10.4,
+    "graph_wins": 103,
+    "trad_wins": 27,
+    "ties": 370
+  }
 }
