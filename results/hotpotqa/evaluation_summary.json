@@ -1,0 +1,9 @@
+{
+  "n_questions": 100,
+  "traditional_avg": 70.90225487923449,
+  "graph_avg": 79.42866891493829,
+  "delta": 8.526414035703795,
+  "graph_wins": 20,
+  "trad_wins": 4,
+  "ties": 76
+}
