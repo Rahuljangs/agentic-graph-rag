@@ -4,14 +4,15 @@ A comprehensive demo comparing **Graph-based RAG** (using [AtomicRAG](https://gi
 
 ## Key Results
 
-### HotpotQA Multi-Hop Reasoning (100 questions)
+### HotpotQA Multi-Hop Reasoning (500 questions)
 
 | Metric | Traditional RAG | Graph RAG | Delta |
 |--------|:--------------:|:---------:|:-----:|
-| **Answer Correctness** | 70.9% | **79.4%** | **+8.5%** |
-| Graph wins | 4 | **20** | — |
+| **Answer Correctness** | 70.0% | **80.9%** | **+10.9%** |
+| **Wins** | 27 | **103** | — |
+| **Ties** | 370 | 370 | — |
 
-> Graph RAG wins **5x more often** than Traditional RAG on multi-hop questions that require connecting facts across multiple documents.
+> Graph RAG wins **3.8x more often** than Traditional RAG on multi-hop questions that require connecting facts across multiple documents. The +10.9% improvement is consistent across 500 bridge-type questions.
 
 ### Medical Dataset (200 questions, 6 metrics)
 
